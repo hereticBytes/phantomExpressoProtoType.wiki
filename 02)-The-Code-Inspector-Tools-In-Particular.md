@@ -6,7 +6,7 @@ In HAXE (like in many other languages as well) every code expression can be trac
 
 ## Debugging
 
-![Debugging_Block](heretic-byte.com/gitHubWiki/Debugging_Block.jpg)
+![Debugging Block](http://heretic-byte.com/gitHubWiki/Debugging_Block.jpg)
 
 ### BlackThread
 
@@ -27,15 +27,3 @@ If the processing of a variable is supposed to be ovserved (like in "classic" de
 ### RedThread With BackTracking
 
 This feature tracks back all variables that have an influence on the observed variable. So, it is possible to see _"where the variable came from"_. This complements the question _"where the variable is going to"_.
-
-## Code Evaluation/ Structure Reconnaissance
-
-### YellowWeb
-
-The YellowWeb is the representation of the class structure of the sofware code. Any reference between types are depicted. So, a further development could implement a generator of e.g a UML Class Diagram.
-
-### OrangeThread
-
-The OrangeThread detects the defacto usage of function at runtime. The OrangeThread could be used for **benchmarking**. It also could be used to analyse the behaviour test-users. How are specific functions used? What usecases are accepted? What workflows are preferred? This could be logged in a permanent statistic.
-
-Also combined with the code-coverage-report, it can tell, how many times a function of a library was used. Is the library used anyway? Is it important or could it be substituted?
