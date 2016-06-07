@@ -6,6 +6,8 @@ In HAXE (like in many other languages as well) every code expression can be trac
 
 ## Debugging
 
+![Debugging_Block](heretic-byte.com/gitHubWiki/Debugging_Block.jpg)
+
 ### BlackThread
 
 The BlackThread is the code recognition on compile time. So, a compiler can be developed that works like any "classic" compiler. It is suitable for a quick debugging approach.
