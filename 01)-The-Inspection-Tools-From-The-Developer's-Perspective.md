@@ -13,12 +13,10 @@ _The information of the gain of a stock is worthless without further information
 
 _Conclusively the live ticker, showing the actual stock values, can be considered to be absolutely wortheless. A pseudo information pretending the tv-station makes a journalistic contribution._
 
-But what does this tell us about debugging and code inspection?
+## Inspection Tools
 
-The software code must be seen as a whole. So, debugging, benchmarking, unit-tests, code-coverage-reports and integrity tests belong to the same family and should be applied complementing each other.
+But what does this consideration above thell us about debugging and code inspection?
 
-## Debugging Tools
+The software code must be seen as a whole. So, debugging, benchmarking, unit-tests, code-coverage-reports and integrity tests and documentation tools belong to the same family and should be applied complementing each other. And it should be inspected with a tool that unifies all these approaches.
 
-In HAXE (like in many other languages as well) every code expression can be tracked. Each expression type will leave a characteristic mark (called _landmark_). Each time a variable is declared, initialized or changes its value, a specific mark will be left as well (called _redSpot_).
-
-
+The goal is to reconoitre the software like in a stretegic operation. It is said, that you can not **know everything**. But in software development you **must**. The only tabu is the customers data, which must be protected from inspection for any price. The loss of the users trust would be a desaster.
