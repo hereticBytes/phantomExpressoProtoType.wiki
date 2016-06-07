@@ -22,4 +22,6 @@ So, it would be very helpful having a visual test, if each step and each vector 
 
 ## Sample Testing
 
-The idea behind sample testing is to have a special kind of integration test. Sample files are created. The creation process is automized and and logged. After every update of the code or after including additional libraries or plug-ins the same samples are created again. The two log-files of the creation process before and after the changes are compared. _Are the benchmarks identical? Could the code be optimized? Is it slower? Does it still work anyway? Is the result identical?_
+The idea behind sample testing is to have a special kind of integration test. Sample files are created. The creation process is automized and and logged. After every update of the code or after including additional libraries or plug-ins the same samples are created again. The two log-files of the creation process before and after the changes are compared. 
+
+_Are the benchmarks identical? Could the code be optimized? Is it slower? Does it still work anyway? Is the result identical?_
