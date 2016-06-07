@@ -1,8 +1,8 @@
 # The Code Inspector Tools In Particular
 
-## Implimentational Aspect
+## A concept draft
 
-In HAXE (like in many other languages as well) every code expression can be tracked. Each expression type will leave a characteristic mark (called _landmark_). Each time a variable is declared, initialized or changes its value, a specific mark will be left as well (called _redSpot_).
+In HAXE (like in many other languages as well) every code expression can be tracked. Each expression type will leave a characteristic mark (in this concept called _landmark_). Each time a variable is declared, initialized or changes its value, a specific mark will be left as well (called _redSpot_).
 
 ## BlackThread
 
