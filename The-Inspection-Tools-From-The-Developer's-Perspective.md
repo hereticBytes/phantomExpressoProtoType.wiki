@@ -1,3 +1,6 @@
 # The Inspection Tools From The Developer's Perspective
 
-![Concept Diagramm 01](http://heretic-byte.com/gitHubWiki/ConceptDiagramm----Developer-And-Testing-Tools.jpg)
+[http://heretic-byte.com/gitHubWiki/ConceptDiagramm----Developer-And-Testing-Tools.jpg](Click here to view the concept diagram in its original scale)
+
+
+
