@@ -1,5 +1,9 @@
 # The Code Inspector Tools In Particular
 
+## Implimentational Aspect
+
+In HAXE (like in many other languages as well) every code expression can be tracked. Each expression type will leave a characteristic mark (called _landmark_). Each time a variable is declared, initialized or changes its value, a specific mark will be left as well (called _redSpot_).
+
 ## BlackThread
 
 The BlackThread is the code recognition on compile time. So, a compiler can be developed that works like any "classic" compiler. It is suitable for a quick debugging approach.
