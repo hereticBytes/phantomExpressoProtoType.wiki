@@ -1,5 +1,7 @@
 ## Code Evaluation/ Structure Reconnaissance
 
+![Evaluation Block](http://heretic-byte.com/gitHubWiki/Code_Evaluation_Block.jpg)
+
 ### YellowWeb
 
 The YellowWeb is the representation of the class structure of the sofware code. Any reference between types are depicted. So, a further development could implement a generator of e.g a UML Class Diagram.
