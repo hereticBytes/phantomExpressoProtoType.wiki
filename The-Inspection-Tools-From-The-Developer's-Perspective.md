@@ -5,11 +5,13 @@ _(You may zoom into this image to see the details)_
 
 In HAXE (like in many other languages as well) every code expression can be tracked. Each expression type will leave a characteristic mark (called _landmark_). Each time a variable is declared, initialized or changes its value, a specific mark will be left as well (called _redSpot_).
 
-## BlackThread
+## Debugging Tools
+
+### BlackThread
 
 The BlackThread is the code recognition on compile time. So, a compiler can be developed that works like any "classic" compiler. It is suitable for a quick debugging approach.
 
-## BlueThread
+### BlueThread
 
 The BlueThread collects all characteristic expression types (ExprDef) and variable expressions as _landmarks_ and _redSpots_ on runtime. Of cause, it stores their position, as well.
 
@@ -17,11 +19,11 @@ Out of this bunch of informations other inspection methods can be distilled.
 
 But the BlueThread may be used for debugging as well. So it can be used to identify the critical code of C++ Nullpointer exception. Therefore (and for other purposes as well) the collector of landmarks and redSpots should be outsourced to a stand-alone software or a debugging server. So, the code that is supposed to be debugged, may crash while the collected data persists in the inspector. 
 
-## RedThread
+### RedThread
 
 If the processing of a variable is supposed to be ovserved (like in "classic" debugging) the redDots belonging to this specific variable are filtered and given out with the landmarks and positions belonging to them.
 
-## RedThread With BackTracking
+### RedThread With BackTracking
 
 This feature tracks back all variables that have an influence on the observed variable. So, it is possible to see _"where the variable came from"_. This complements the question _"where the variable is going to"_.
 
