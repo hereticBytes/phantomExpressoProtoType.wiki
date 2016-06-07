@@ -1,0 +1,1 @@
+![Personal Debugging Tools](http://heretic-byte.com//gitHubWiki/ConceptDiagramm----Personal-Debugging-Tools.jpg)
