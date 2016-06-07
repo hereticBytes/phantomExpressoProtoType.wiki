@@ -6,7 +6,7 @@ In HAXE (like in many other languages as well) every code expression can be trac
 
 ## Debugging
 
-
+![Debugging Block](http://heretic-byte.com/gitHubWiki/Debugging_Block.jpg)
 
 ### BlackThread
 
