@@ -10,6 +10,6 @@ The main idea of _phantom.expresso_ is, first to **collect** the **data to inspe
 
 ## What does the prototype show?
 
-The purpose of this prototype is to show you that the largest hurdle of macro infusion, which is often seen as a _dark art_ is already taken. Beside that, I want to make the concept, that I describe in this wiki, more transparent.
+The purpose of this prototype is to show you, that the largest hurdle of macro infusion, which is often seen as a _dark art_, is already taken. Beside that, I want to make the concept, that I describe in this wiki, more transparent.
 
 The features described in this wiki are not implemented yet.
